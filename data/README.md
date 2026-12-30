@@ -1,5 +1,8 @@
 # Data acquisition and preparation
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 **Official dataset:** [Defra local authority collected waste management annual results](https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results)
 
 Download 'Local authority collected waste generation annual results 2024/25 (England and regions) and local authority data annual results 2024/25' ODS and corresponding 2023/24 archived annual results via previous releases; consult 2024/25 methodology.

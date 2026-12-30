@@ -14,6 +14,13 @@ This is a simulated professional engagement using public data, not a real client
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [2024/25 LA and Regional ODS (2.04 MB)](https://assets.publishing.service.gov.uk/media/69c68a6578ca1aa5a63609c3/LA_and_Regional_Spreadsheet_2024-25.ods)
+- [2023/24 LA and Regional ODS (1.9 MB)](https://assets.publishing.service.gov.uk/media/69c3ce55b66ff902f454414f/LA_and_Regional_Spreadsheet_2023-21_rev1.ods)
+
+
+
 **Official dataset:** [Defra local authority collected waste management annual results](https://www.gov.uk/government/statistics/local-authority-collected-waste-management-annual-results)
 
 Download 'Local authority collected waste generation annual results 2024/25 (England and regions) and local authority data annual results 2024/25' ODS and corresponding 2023/24 archived annual results via previous releases; consult 2024/25 methodology.
