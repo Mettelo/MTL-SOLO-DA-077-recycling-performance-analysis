@@ -1,0 +1,7 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Rates 0–100",,,NOT_RUN,
+T2,"unique LA/year",,,NOT_RUN,
+T3,"stable matched boundary",,,NOT_RUN,
+T4,"verify five source cells",,,NOT_RUN,
+T5,"report excluded authority types and missing",,,NOT_RUN,
+T6,"national rate separately sourced.",,,NOT_RUN,
